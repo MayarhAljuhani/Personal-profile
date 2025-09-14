@@ -1,0 +1,89 @@
+  :root { /* 7 */ 
+  --bodyBG: #f6f6f6; /* لون خلفية الصفحة */
+  --bodyFont: #2b3445;
+  --blue: #9fc5ef; /* لون أزرق */
+  --blue-button: #1976d2; /* لون زر أزرق */
+  --red-button: #e41d43; /* لون زر أحمر */
+
+  --icons: #40464d; /* لون الأيقونات */
+
+  --footer-bg: #212529; /* لون خلفية الفوتر */
+
+  --white: #fff;
+}
+
+
+body {
+  background-color: var(--bodyBG); /* var change */
+  color: var(--bodyFont);
+}
+  
+  
+    
+  *{
+    margin: 0;
+    padding: 0;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap");
+
+html {  /* ثانيا */
+  font-family: system-ui, -apple-system, "Roboto", sans-serif;
+ box-sizing: border-box;
+ scroll-behavior: smooth;
+}
+*,
+*:before, /*   تثبت العرض 600 */
+*:after { box-sizing: inherit;
+}
+h1 { /* ثالثا */
+    width: 600px ; /*  العرض*/
+    padding-left: 100px; /*  المسافة الداخلية من اليسار */
+ 
+
+}
+::-webkit-scrollbar { /* رابعا */
+  width: 0.88rem;
+}
+::-webkit-scrollbar-track { /*  مسار شريط التمرير */
+  border: 7px solid #292c3b;
+  box-shadow: inset 0 0 2.5px 2px rgba(0, 0, 0, 0.5);
+  border-radius: 4px;
+  background-color: #d4d4d8;
+}
+::-webkit-scrollbar-thumb { /*  شريط التمرير */
+  background: #999;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover { /*  عند التمرير */
+  background: #555;
+}
+/*  Scrollbar for Firefox */
+html {
+  scrollbar-color: #9e4673 #3d4a59;
+}
+/*   عناصر html*/
+a, button { /*  خامسا */
+  all: unset;  /*  لإزالة جميع الأنماط الافتراضية */
+  display:inline-block; /* في نفس السطر   */
+  transition: 0.2s;
+
+}
+button:active ,a:active {
+    scale: 0.9; /*  عند الضغط */
+}
+button:hover ,a:hover {
+    cursor: pointer; 
+}
+li {
+    margin-left: 2rem;
+    list-style: none; /*  لإزالة النقاط */
+}
+.flex { /*  سادسا */
+    display: flex;  /* يخلي عناصر ul في صف واحد */
+    align-items: center; /*  محاذاة العناصر عموديا */
+}
+.border {
+    border: 4px solid rgb(207, 0, 0);
+   
+}
